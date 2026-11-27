@@ -171,3 +171,7 @@ build/          dev.sh (Linux), build.sh, build-windows.ps1
 ## Feedback
 
 File issues or ping the author directly. This is pre-release.
+
+## Funding
+
+The authors gratefully acknowledge support from the University of Illinois Chicago Institute for Health Data Science Research and from the What If… Awards for Creative Medical Research.
